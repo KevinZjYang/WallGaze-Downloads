@@ -508,44 +508,48 @@
               <img src="flat.png" alt="" />
             </div>
             <div>
-              <p class="platform-label" data-zh="Windows 扩展 · 1.0.4" data-en="Windows companion · 1.0.4">
-                Windows 扩展 · 1.0.4
+              <p class="platform-label" data-zh="Windows 扩展 · 1.2.0" data-en="Windows companion · 1.2.0">
+                Windows 扩展 · 1.2.0
               </p>
               <h2>WallGaze Tray</h2>
             </div>
           </div>
           <p
             class="platform-desc"
-            data-zh="系统托盘快捷更换壁纸、收藏当前壁纸、悬浮球一键换图。"
-            data-en="Quick wallpaper change, favorites and edge ball from the system tray."
+            data-zh="系统托盘快捷更换壁纸、收藏当前壁纸、悬浮球一键换图；全新原生自绘界面，跟随系统在墨 / 纸主题间切换。"
+            data-en="Quick wallpaper change, favorites and edge ball from the system tray, now with a native self-drawn UI that follows the system between Ink and Paper themes."
           >
-            系统托盘快捷更换壁纸、收藏当前壁纸、悬浮球一键换图。
+            系统托盘快捷更换壁纸、收藏当前壁纸、悬浮球一键换图；全新原生自绘界面，跟随系统在墨 /
+            纸主题间切换。
           </p>
           <ul class="meta-list">
-            <li data-zh="安装包 WallGazeTraySetup-1.0.4.exe" data-en="Installer WallGazeTraySetup-1.0.4.exe">
-              安装包 WallGazeTraySetup-1.0.4.exe
+            <li data-zh="安装包 WallGazeTraySetup-1.2.0.exe" data-en="Installer WallGazeTraySetup-1.2.0.exe">
+              安装包 WallGazeTraySetup-1.2.0.exe
             </li>
             <li
-              data-zh="便携包 WallGazeTray-portable-1.0.4.zip"
-              data-en="Portable WallGazeTray-portable-1.0.4.zip"
+              data-zh="便携包 WallGazeTray-portable-1.2.0.zip"
+              data-en="Portable WallGazeTray-portable-1.2.0.zip"
             >
-              便携包 WallGazeTray-portable-1.0.4.zip
+              便携包 WallGazeTray-portable-1.2.0.zip
             </li>
-            <li data-zh="依赖 .NET 8 Desktop Runtime" data-en="Requires .NET 8 Desktop Runtime">
-              依赖 .NET 8 Desktop Runtime
+            <li data-zh="原生单文件，无需 .NET 运行时" data-en="Native single exe, no .NET runtime needed">
+              原生单文件，无需 .NET 运行时
+            </li>
+            <li data-zh="Windows 10 1809+ (x64) / Windows 11" data-en="Windows 10 1809+ (x64) / Windows 11">
+              Windows 10 1809+ (x64) / Windows 11
             </li>
           </ul>
           <div class="btn-row">
             <a
               class="btn btn-primary"
-              href="https://github.com/KevinZjYang/WallGaze-Downloads/releases/download/v1.0.4/WallGazeTraySetup-1.0.4.exe"
+              href="https://github.com/KevinZjYang/WallGaze-Downloads/releases/download/v1.2.0/WallGazeTraySetup-1.2.0.exe"
               data-zh="下载安装包"
               data-en="Download installer"
               >下载安装包</a
             >
             <a
               class="btn btn-ghost"
-              href="https://github.com/KevinZjYang/WallGaze-Downloads/releases/download/v1.0.4/WallGazeTray-portable-1.0.4.zip"
+              href="https://github.com/KevinZjYang/WallGaze-Downloads/releases/download/v1.2.0/WallGazeTray-portable-1.2.0.zip"
               data-zh="下载便携版"
               data-en="Download portable"
               >下载便携版</a
@@ -553,12 +557,12 @@
           </div>
           <a
             class="text-link sub-link"
-            href="https://dotnet.microsoft.com/download/dotnet/8.0"
+            href="https://github.com/KevinZjYang/WallGaze-Downloads/releases/download/v1.2.0/checksums.sha256"
             target="_blank"
             rel="noopener"
-            data-zh="若无法运行，先安装 .NET 8 Desktop Runtime →"
-            data-en="If it won't start, install .NET 8 Desktop Runtime first →"
-            >若无法运行，先安装 .NET 8 Desktop Runtime →</a
+            data-zh="校验文件 SHA256 →"
+            data-en="SHA256 checksums →"
+            >校验文件 SHA256 →</a
           >
         </article>
 
@@ -623,7 +627,12 @@
           >
             安装包托管在公开仓库 WallGaze-Downloads 的 GitHub Releases，文件名均带版本号。
           </li>
-
+          <li
+            data-zh="托盘程序及安装包尚未签名。请在运行前核对下载文件的 SHA256，若与校验文件不一致，请勿运行。"
+            data-en="The tray app and installer are unsigned. Compare the SHA256 of your download with the checksums file before running it. If they differ, do not run the file."
+          >
+            托盘程序及安装包尚未签名。请在运行前核对下载文件的 SHA256，若与校验文件不一致，请勿运行。
+          </li>
           <li
             data-zh="UWP 主程序本体不在此分发；旁加载包请从项目内 Releases（需仓库权限）获取。"
             data-en="The UWP main app is not distributed here. Sideload packages live in the private project Releases (repo access required)."
